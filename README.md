@@ -19,8 +19,6 @@ cp .env.example .env
 # Edit .env and set GEMINI_API_KEY=your_key_here
 ```
 
-Get a free key at: https://aistudio.google.com/app/apikey
-
 ### 2. Backend
 
 ```bash
