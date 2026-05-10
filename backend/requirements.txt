@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pdfplumber
+google-genai
+openai-whisper
+opencv-python-headless
+aiofiles
+pillow
+python-multipart
+pydantic-settings

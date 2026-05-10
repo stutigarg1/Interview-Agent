@@ -1,0 +1,184 @@
+{
+  "roles": [
+    {
+      "id": "software_engineer",
+      "title": "Software Engineer",
+      "keywords": ["python", "java", "c++", "golang", "rust", "algorithms", "data structures", "oop", "software development", "coding"],
+      "domains": ["algorithms", "system design", "debugging", "code review", "testing"]
+    },
+    {
+      "id": "frontend_engineer",
+      "title": "Frontend Engineer",
+      "keywords": ["react", "vue", "angular", "javascript", "typescript", "css", "html", "webpack", "ui", "ux"],
+      "domains": ["component design", "state management", "performance optimization", "accessibility", "browser APIs"]
+    },
+    {
+      "id": "backend_engineer",
+      "title": "Backend Engineer",
+      "keywords": ["api", "rest", "graphql", "microservices", "databases", "sql", "nosql", "server", "cloud"],
+      "domains": ["API design", "database modeling", "scalability", "security", "caching"]
+    },
+    {
+      "id": "full_stack_engineer",
+      "title": "Full Stack Engineer",
+      "keywords": ["full stack", "fullstack", "react", "node", "express", "mongodb", "postgresql", "docker"],
+      "domains": ["frontend", "backend", "DevOps basics", "system design", "API integration"]
+    },
+    {
+      "id": "data_scientist",
+      "title": "Data Scientist",
+      "keywords": ["machine learning", "deep learning", "tensorflow", "pytorch", "pandas", "numpy", "statistics", "jupyter", "sklearn"],
+      "domains": ["ML algorithms", "feature engineering", "model evaluation", "statistics", "data visualization"]
+    },
+    {
+      "id": "ml_engineer",
+      "title": "ML Engineer",
+      "keywords": ["mlops", "model deployment", "kubeflow", "mlflow", "feature store", "training pipelines", "inference"],
+      "domains": ["model deployment", "training infrastructure", "model monitoring", "feature engineering", "A/B testing"]
+    },
+    {
+      "id": "data_engineer",
+      "title": "Data Engineer",
+      "keywords": ["spark", "hadoop", "airflow", "dbt", "kafka", "etl", "data pipeline", "bigquery", "redshift"],
+      "domains": ["ETL pipelines", "data warehousing", "stream processing", "data modeling", "orchestration"]
+    },
+    {
+      "id": "devops_engineer",
+      "title": "DevOps Engineer",
+      "keywords": ["kubernetes", "docker", "ci/cd", "jenkins", "terraform", "ansible", "aws", "azure", "gcp", "linux"],
+      "domains": ["infrastructure as code", "CI/CD", "container orchestration", "monitoring", "incident response"]
+    },
+    {
+      "id": "cloud_architect",
+      "title": "Cloud Architect",
+      "keywords": ["aws", "azure", "gcp", "cloud architecture", "multi-cloud", "serverless", "vpc", "iam"],
+      "domains": ["cloud design patterns", "cost optimization", "security", "high availability", "disaster recovery"]
+    },
+    {
+      "id": "security_engineer",
+      "title": "Security Engineer",
+      "keywords": ["cybersecurity", "penetration testing", "soc", "siem", "vulnerability", "encryption", "oauth", "jwt"],
+      "domains": ["threat modeling", "secure coding", "incident response", "compliance", "identity management"]
+    },
+    {
+      "id": "product_manager",
+      "title": "Product Manager",
+      "keywords": ["product roadmap", "agile", "scrum", "kpi", "okr", "user stories", "stakeholder", "go-to-market"],
+      "domains": ["product strategy", "prioritization", "metrics", "user research", "cross-functional leadership"]
+    },
+    {
+      "id": "data_analyst",
+      "title": "Data Analyst",
+      "keywords": ["sql", "tableau", "power bi", "excel", "analytics", "reporting", "dashboard", "business intelligence"],
+      "domains": ["SQL querying", "data visualization", "statistical analysis", "reporting", "business insights"]
+    },
+    {
+      "id": "ios_engineer",
+      "title": "iOS Engineer",
+      "keywords": ["swift", "objective-c", "xcode", "ios", "uikit", "swiftui", "cocoa", "app store"],
+      "domains": ["iOS architecture", "UIKit/SwiftUI", "Core Data", "networking", "App Store deployment"]
+    },
+    {
+      "id": "android_engineer",
+      "title": "Android Engineer",
+      "keywords": ["kotlin", "java", "android", "android studio", "jetpack compose", "gradle", "play store"],
+      "domains": ["Android architecture", "Jetpack", "Room database", "background processing", "Play Store"]
+    },
+    {
+      "id": "site_reliability_engineer",
+      "title": "Site Reliability Engineer",
+      "keywords": ["sre", "reliability", "slo", "sla", "error budget", "on-call", "prometheus", "grafana"],
+      "domains": ["reliability engineering", "incident management", "SLOs/SLAs", "capacity planning", "automation"]
+    },
+    {
+      "id": "embedded_engineer",
+      "title": "Embedded Systems Engineer",
+      "keywords": ["embedded", "rtos", "c", "firmware", "microcontroller", "iot", "arm", "fpga"],
+      "domains": ["firmware development", "RTOS", "hardware interfaces", "memory management", "debugging"]
+    },
+    {
+      "id": "blockchain_engineer",
+      "title": "Blockchain Engineer",
+      "keywords": ["solidity", "ethereum", "web3", "smart contracts", "defi", "nft", "blockchain"],
+      "domains": ["smart contract development", "DeFi protocols", "security auditing", "consensus mechanisms", "tokenomics"]
+    },
+    {
+      "id": "game_developer",
+      "title": "Game Developer",
+      "keywords": ["unity", "unreal", "c#", "game engine", "3d", "graphics", "physics engine", "shader"],
+      "domains": ["game mechanics", "graphics programming", "physics", "multiplayer", "performance optimization"]
+    },
+    {
+      "id": "qa_engineer",
+      "title": "QA Engineer",
+      "keywords": ["testing", "selenium", "cypress", "jest", "pytest", "qa", "test automation", "bug tracking"],
+      "domains": ["test strategy", "automation frameworks", "performance testing", "API testing", "regression testing"]
+    },
+    {
+      "id": "solutions_architect",
+      "title": "Solutions Architect",
+      "keywords": ["solution design", "enterprise architecture", "integration", "api gateway", "erp", "crm"],
+      "domains": ["system integration", "technical proposals", "client consultation", "scalability", "vendor evaluation"]
+    },
+    {
+      "id": "ai_engineer",
+      "title": "AI Engineer",
+      "keywords": ["llm", "gpt", "transformers", "langchain", "openai", "anthropic", "prompt engineering", "rag", "vector db"],
+      "domains": ["LLM integration", "RAG systems", "prompt engineering", "AI safety", "model fine-tuning"]
+    },
+    {
+      "id": "database_administrator",
+      "title": "Database Administrator",
+      "keywords": ["dba", "oracle", "mysql", "postgresql", "mongodb", "query optimization", "replication", "backup"],
+      "domains": ["schema design", "query optimization", "replication", "backup & recovery", "performance tuning"]
+    },
+    {
+      "id": "technical_lead",
+      "title": "Technical Lead",
+      "keywords": ["tech lead", "team lead", "architecture", "mentoring", "code review", "sprint planning"],
+      "domains": ["technical leadership", "architecture decisions", "team mentoring", "project planning", "stakeholder communication"]
+    },
+    {
+      "id": "engineering_manager",
+      "title": "Engineering Manager",
+      "keywords": ["people management", "hiring", "performance review", "roadmap", "cross-functional", "delivery"],
+      "domains": ["people management", "team building", "delivery management", "stakeholder alignment", "technical strategy"]
+    },
+    {
+      "id": "research_scientist",
+      "title": "Research Scientist",
+      "keywords": ["research", "publications", "phd", "experimentation", "hypothesis", "arxiv", "nlp", "computer vision"],
+      "domains": ["experimental design", "literature review", "paper writing", "model innovation", "evaluation methodology"]
+    },
+    {
+      "id": "cybersecurity_analyst",
+      "title": "Cybersecurity Analyst",
+      "keywords": ["threat analysis", "soc analyst", "malware", "forensics", "log analysis", "ids", "ips"],
+      "domains": ["threat detection", "log analysis", "malware analysis", "incident response", "SIEM tools"]
+    },
+    {
+      "id": "network_engineer",
+      "title": "Network Engineer",
+      "keywords": ["networking", "cisco", "bgp", "ospf", "tcp/ip", "vpn", "firewall", "load balancer"],
+      "domains": ["routing protocols", "network security", "VPN configuration", "load balancing", "troubleshooting"]
+    },
+    {
+      "id": "ui_ux_designer",
+      "title": "UI/UX Designer",
+      "keywords": ["figma", "sketch", "user research", "wireframe", "prototype", "design system", "usability"],
+      "domains": ["user research", "interaction design", "design systems", "usability testing", "prototyping"]
+    },
+    {
+      "id": "technical_writer",
+      "title": "Technical Writer",
+      "keywords": ["documentation", "api docs", "technical writing", "confluence", "jira", "markdown"],
+      "domains": ["API documentation", "user guides", "documentation architecture", "content strategy", "developer experience"]
+    },
+    {
+      "id": "general_software",
+      "title": "General Software Professional",
+      "keywords": [],
+      "domains": ["problem solving", "software fundamentals", "teamwork", "communication", "continuous learning"]
+    }
+  ]
+}
